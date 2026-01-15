@@ -1,16 +1,51 @@
-## Hi there 👋
+# 👋 Hi, I'm Eldor
 
-<!--
-**LEADER0000/LEADER0000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Turning ideas into bots 🤖
+> Learning Python | Building useful things
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+* 💻 Interested in programming, automation, and useful digital tools
+* 🤖 I build and experiment with Telegram bots
+* 📚 Currently learning: **Python, APIs, Git/GitHub**
+* 🎯 Goal: create real projects and grow into a strong developer
+
+---
+
+## 🧰 Tech Stack
+
+* 🐍 Python
+* 🤖 Telegram Bots
+* 🌐 HTML (basic)
+* ⚙️ Git & GitHub
+* 📱 Android + Termux
+
+---
+
+## 📌 Current Focus
+
+* Building practical projects
+* Learning backend basics
+* Improving problem-solving skills
+
+---
+
+## 📊 GitHub Stats
+
+> (These will update automatically when you push projects)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=LEADER0000\&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=LEADER0000\&layout=compact)
+
+---
+
+## 🤝 Connect with Me
+
+* GitHub: [https://github.com/LEADER0000](https://github.com/LEADER0000)
+
+---
+
+✨ *This profile is just the beginning. Bigger projects are coming.*
